@@ -1,0 +1,8 @@
+001;Alimento;50;OK
+002;Oxígeno;10;DAÑADO
+003;Alimento;20;OK
+004;Medicinas;15;OK
+005;Oxígeno;25;OK
+006;Agua;40;DAÑADO
+007;Medicinas;5;OK
+008;Agua;30;OK
